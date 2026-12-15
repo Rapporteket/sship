@@ -54,11 +54,11 @@ rate limits.
 gh("repos/Rapporteket/sship/branches")
 #> $content
 #>       name                               commit.sha
-#> 1 gh-pages f7c7ae3960a49fd2080418216d8d20d33e1af4a4
-#> 2     main d8a6299d4b522f7d3fa4871f7c9fcdbba4c2c6e6
+#> 1 gh-pages 9671106cdc86c0f30de84089456384773aca8f28
+#> 2     main 0e49dd65b9d1e42f6b11848cbca9aeefa6816f09
 #>                                                                                        commit.url
-#> 1 https://api.github.com/repos/Rapporteket/sship/commits/f7c7ae3960a49fd2080418216d8d20d33e1af4a4
-#> 2 https://api.github.com/repos/Rapporteket/sship/commits/d8a6299d4b522f7d3fa4871f7c9fcdbba4c2c6e6
+#> 1 https://api.github.com/repos/Rapporteket/sship/commits/9671106cdc86c0f30de84089456384773aca8f28
+#> 2 https://api.github.com/repos/Rapporteket/sship/commits/0e49dd65b9d1e42f6b11848cbca9aeefa6816f09
 #>   protected
 #> 1     FALSE
 #> 2      TRUE
@@ -68,7 +68,7 @@ gh("repos/Rapporteket/sship/branches")
 #> 
 #> $response
 #> Response [https://api.github.com/repos/Rapporteket/sship/branches]
-#>   Date: 2026-08-28 13:00
+#>   Date: 2026-12-15 10:27
 #>   Status: 200
 #>   Content-Type: application/json; charset=utf-8
 #>   Size: 400 B
@@ -86,13 +86,13 @@ github_api("/rate_limit")
 #> [1] 15000
 #> 
 #> $content$resources$core$used
-#> [1] 0
+#> [1] 6
 #> 
 #> $content$resources$core$remaining
-#> [1] 15000
+#> [1] 14994
 #> 
 #> $content$resources$core$reset
-#> [1] 1787925657
+#> [1] 1797333944
 #> 
 #> 
 #> $content$resources$search
@@ -106,7 +106,7 @@ github_api("/rate_limit")
 #> [1] 30
 #> 
 #> $content$resources$search$reset
-#> [1] 1787922117
+#> [1] 1797330538
 #> 
 #> 
 #> $content$resources$graphql
@@ -120,7 +120,7 @@ github_api("/rate_limit")
 #> [1] 10000
 #> 
 #> $content$resources$graphql$reset
-#> [1] 1787925657
+#> [1] 1797334078
 #> 
 #> 
 #> $content$resources$integration_manifest
@@ -134,7 +134,7 @@ github_api("/rate_limit")
 #> [1] 5000
 #> 
 #> $content$resources$integration_manifest$reset
-#> [1] 1787925657
+#> [1] 1797334078
 #> 
 #> 
 #> $content$resources$source_import
@@ -148,7 +148,7 @@ github_api("/rate_limit")
 #> [1] 100
 #> 
 #> $content$resources$source_import$reset
-#> [1] 1787922117
+#> [1] 1797330538
 #> 
 #> 
 #> $content$resources$code_scanning_autofix
@@ -162,21 +162,21 @@ github_api("/rate_limit")
 #> [1] 10
 #> 
 #> $content$resources$code_scanning_autofix$reset
-#> [1] 1787922117
+#> [1] 1797330538
 #> 
 #> 
 #> $content$resources$actions_runner_registration
 #> $content$resources$actions_runner_registration$limit
-#> [1] 10000
+#> [1] 20000
 #> 
 #> $content$resources$actions_runner_registration$used
 #> [1] 0
 #> 
 #> $content$resources$actions_runner_registration$remaining
-#> [1] 10000
+#> [1] 20000
 #> 
 #> $content$resources$actions_runner_registration$reset
-#> [1] 1787925657
+#> [1] 1797334078
 #> 
 #> 
 #> $content$resources$scim
@@ -190,7 +190,7 @@ github_api("/rate_limit")
 #> [1] 15000
 #> 
 #> $content$resources$scim$reset
-#> [1] 1787925657
+#> [1] 1797334078
 #> 
 #> 
 #> $content$resources$dependency_snapshots
@@ -204,7 +204,7 @@ github_api("/rate_limit")
 #> [1] 100
 #> 
 #> $content$resources$dependency_snapshots$reset
-#> [1] 1787922117
+#> [1] 1797330538
 #> 
 #> 
 #> $content$resources$dependency_sbom
@@ -218,7 +218,7 @@ github_api("/rate_limit")
 #> [1] 200
 #> 
 #> $content$resources$dependency_sbom$reset
-#> [1] 1787922117
+#> [1] 1797330538
 #> 
 #> 
 #> $content$resources$audit_log
@@ -232,7 +232,7 @@ github_api("/rate_limit")
 #> [1] 1750
 #> 
 #> $content$resources$audit_log$reset
-#> [1] 1787925657
+#> [1] 1797334078
 #> 
 #> 
 #> $content$resources$audit_log_streaming
@@ -246,7 +246,7 @@ github_api("/rate_limit")
 #> [1] 15
 #> 
 #> $content$resources$audit_log_streaming$reset
-#> [1] 1787925657
+#> [1] 1797334078
 #> 
 #> 
 #> $content$resources$code_search
@@ -260,7 +260,7 @@ github_api("/rate_limit")
 #> [1] 10
 #> 
 #> $content$resources$code_search$reset
-#> [1] 1787922117
+#> [1] 1797330538
 #> 
 #> 
 #> $content$resources$copilot_usage_records
@@ -274,7 +274,7 @@ github_api("/rate_limit")
 #> [1] 1750
 #> 
 #> $content$resources$copilot_usage_records$reset
-#> [1] 1787925657
+#> [1] 1797334078
 #> 
 #> 
 #> $content$resources$enterprise_token_inventory
@@ -288,7 +288,7 @@ github_api("/rate_limit")
 #> [1] 1750
 #> 
 #> $content$resources$enterprise_token_inventory$reset
-#> [1] 1787925657
+#> [1] 1797334078
 #> 
 #> 
 #> 
@@ -297,13 +297,13 @@ github_api("/rate_limit")
 #> [1] 15000
 #> 
 #> $content$rate$used
-#> [1] 0
+#> [1] 6
 #> 
 #> $content$rate$remaining
-#> [1] 15000
+#> [1] 14994
 #> 
 #> $content$rate$reset
-#> [1] 1787925657
+#> [1] 1797333944
 #> 
 #> 
 #> 
@@ -312,7 +312,7 @@ github_api("/rate_limit")
 #> 
 #> $response
 #> Response [https://api.github.com/rate_limit]
-#>   Date: 2026-08-28 13:00
+#>   Date: 2026-12-15 10:27
 #>   Status: 200
 #>   Content-Type: application/json; charset=utf-8
 #>   Size: 1.24 kB
@@ -328,13 +328,13 @@ rate_limit()
 #> [1] 15000
 #> 
 #> $content$resources$core$used
-#> [1] 0
+#> [1] 6
 #> 
 #> $content$resources$core$remaining
-#> [1] 15000
+#> [1] 14994
 #> 
 #> $content$resources$core$reset
-#> [1] 1787925657
+#> [1] 1797333944
 #> 
 #> 
 #> $content$resources$search
@@ -348,7 +348,7 @@ rate_limit()
 #> [1] 30
 #> 
 #> $content$resources$search$reset
-#> [1] 1787922117
+#> [1] 1797330538
 #> 
 #> 
 #> $content$resources$graphql
@@ -362,7 +362,7 @@ rate_limit()
 #> [1] 10000
 #> 
 #> $content$resources$graphql$reset
-#> [1] 1787925657
+#> [1] 1797334078
 #> 
 #> 
 #> $content$resources$integration_manifest
@@ -376,7 +376,7 @@ rate_limit()
 #> [1] 5000
 #> 
 #> $content$resources$integration_manifest$reset
-#> [1] 1787925657
+#> [1] 1797334078
 #> 
 #> 
 #> $content$resources$source_import
@@ -390,7 +390,7 @@ rate_limit()
 #> [1] 100
 #> 
 #> $content$resources$source_import$reset
-#> [1] 1787922117
+#> [1] 1797330538
 #> 
 #> 
 #> $content$resources$code_scanning_autofix
@@ -404,21 +404,21 @@ rate_limit()
 #> [1] 10
 #> 
 #> $content$resources$code_scanning_autofix$reset
-#> [1] 1787922117
+#> [1] 1797330538
 #> 
 #> 
 #> $content$resources$actions_runner_registration
 #> $content$resources$actions_runner_registration$limit
-#> [1] 10000
+#> [1] 20000
 #> 
 #> $content$resources$actions_runner_registration$used
 #> [1] 0
 #> 
 #> $content$resources$actions_runner_registration$remaining
-#> [1] 10000
+#> [1] 20000
 #> 
 #> $content$resources$actions_runner_registration$reset
-#> [1] 1787925657
+#> [1] 1797334078
 #> 
 #> 
 #> $content$resources$scim
@@ -432,7 +432,7 @@ rate_limit()
 #> [1] 15000
 #> 
 #> $content$resources$scim$reset
-#> [1] 1787925657
+#> [1] 1797334078
 #> 
 #> 
 #> $content$resources$dependency_snapshots
@@ -446,7 +446,7 @@ rate_limit()
 #> [1] 100
 #> 
 #> $content$resources$dependency_snapshots$reset
-#> [1] 1787922117
+#> [1] 1797330538
 #> 
 #> 
 #> $content$resources$dependency_sbom
@@ -460,7 +460,7 @@ rate_limit()
 #> [1] 200
 #> 
 #> $content$resources$dependency_sbom$reset
-#> [1] 1787922117
+#> [1] 1797330538
 #> 
 #> 
 #> $content$resources$audit_log
@@ -474,7 +474,7 @@ rate_limit()
 #> [1] 1750
 #> 
 #> $content$resources$audit_log$reset
-#> [1] 1787925657
+#> [1] 1797334078
 #> 
 #> 
 #> $content$resources$audit_log_streaming
@@ -488,7 +488,7 @@ rate_limit()
 #> [1] 15
 #> 
 #> $content$resources$audit_log_streaming$reset
-#> [1] 1787925657
+#> [1] 1797334078
 #> 
 #> 
 #> $content$resources$code_search
@@ -502,7 +502,7 @@ rate_limit()
 #> [1] 10
 #> 
 #> $content$resources$code_search$reset
-#> [1] 1787922117
+#> [1] 1797330538
 #> 
 #> 
 #> $content$resources$copilot_usage_records
@@ -516,7 +516,7 @@ rate_limit()
 #> [1] 1750
 #> 
 #> $content$resources$copilot_usage_records$reset
-#> [1] 1787925657
+#> [1] 1797334078
 #> 
 #> 
 #> $content$resources$enterprise_token_inventory
@@ -530,7 +530,7 @@ rate_limit()
 #> [1] 1750
 #> 
 #> $content$resources$enterprise_token_inventory$reset
-#> [1] 1787925657
+#> [1] 1797334078
 #> 
 #> 
 #> 
@@ -539,13 +539,13 @@ rate_limit()
 #> [1] 15000
 #> 
 #> $content$rate$used
-#> [1] 0
+#> [1] 6
 #> 
 #> $content$rate$remaining
-#> [1] 15000
+#> [1] 14994
 #> 
 #> $content$rate$reset
-#> [1] 1787925657
+#> [1] 1797333944
 #> 
 #> 
 #> 
@@ -554,7 +554,7 @@ rate_limit()
 #> 
 #> $response
 #> Response [https://api.github.com/rate_limit]
-#>   Date: 2026-08-28 13:00
+#>   Date: 2026-12-15 10:27
 #>   Status: 200
 #>   Content-Type: application/json; charset=utf-8
 #>   Size: 1.24 kB
